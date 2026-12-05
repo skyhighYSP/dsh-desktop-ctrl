@@ -1,0 +1,30 @@
+{
+  "name": "dsh-desktop-ctrl",
+  "version": "0.1.0",
+  "private": true,
+  "description": "不抢鼠标、不抢焦点的桌面操控：按控件名或坐标操作 Windows 窗口，用完即退出，不常驻后台。",
+  "type": "module",
+  "main": "index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "bin/DeskCtl.exe",
+    "bin/DeskCtl.cs",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "license": "MIT"
+}
