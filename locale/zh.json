@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "静默桌面操控",
+    "description": "不移动鼠标、不抢焦点地操作 Windows 窗口。用完即退出，不常驻后台，不写开机启动项。",
+    "detail": "docs/DETAIL.md"
+  }
+}
