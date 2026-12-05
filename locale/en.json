@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Silent desktop control",
+    "description": "Operate Windows windows without moving the mouse or stealing focus. Each call runs once and exits; nothing runs in the background and no startup entry is created.",
+    "detail": "docs/DETAIL.md"
+  }
+}
